@@ -1,0 +1,11 @@
+﻿/* Basic stylesheet for FLIRT4FREE Download Manager */
+#FLIRT4FREE-download-manager {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#FLIRT4FREE-download-manager .cancel-download-btn:hover {
+  background-color: var(--bg-darker);
+}
+#downloads-container {
+  scrollbar-width: thin;
+}
+
